@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Иностранные материнские компании · GLEIF Level 2</title>
+<style>
+:root{--bg:#f2f5f6;--ink:#142f3b;--muted:#5c707b;--line:#dce4e7;--deep:#102e38;--teal:#007769;--blue:#5074ba;--orange:#b25414;--gold:#fac16d;--pale:#e2f3ef}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+body,button,input,select{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+button,select{color:inherit;font-size:inherit;cursor:pointer;background:none;border:none;padding:0}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #5e9dff;outline-offset:3px}
+svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round;flex-shrink:0}
+.wrap{max-width:1296px;width:92%;margin:0 auto}
+header{background:var(--deep);color:white}
+header .wrap,.line,.tools,.key,.legend,.brand,.control,.check,.download,.nav,.panel-head,.card-name,.barrow,.ctitle{display:flex;align-items:center}
+header .wrap,.line,.panel-head,.card-name,.ctitle{justify-content:space-between}
+header .wrap{height:61px}
+.brand{font-size:18px;font-weight:730;letter-spacing:1px;gap:12px}
+.brand svg{color:#75e1c5;width:33px;height:33px;stroke-width:1.55}
+.brand span{font-size:14px;color:#d0e1e5;font-weight:450;letter-spacing:.1px;border-left:1px solid #52696f;padding-left:16px;margin-left:4px}
+.nav{gap:20px;font-size:13px}
+.nav button{display:flex;align-items:center;gap:7px;color:#e1f1f0}
+.nav svg{width:16px}
+main{padding:26px 0 14px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(24px,2.4vw,33px);font-weight:700;letter-spacing:-1px;line-height:1.18}
+h2{font-size:18px;line-height:1.34;letter-spacing:-.32px}
+.sub,.small,footer{color:var(--muted)}
+.sub{font-size:14px;margin-top:6px}
+.small{font-size:12px}
+#status{font-weight:550;color:#915113;background:#ffedcf;display:inline-flex;padding:4px 10px;border-radius:6px;font-size:12px}
+#status.real{color:var(--teal);background:#d7efe9}
+.tools{gap:12px;margin:20px 0 18px;flex-wrap:wrap}
+.control,.download{background:white;border:1px solid #cedadd;border-radius:8px;position:relative;height:39px;padding:0 12px;gap:9px}
+.control svg:last-child{width:15px}
+.control svg{color:#536976;pointer-events:none}
+.control select{appearance:none;position:absolute;inset:0;opacity:0;width:100%;height:100%}
+.control:focus-within{outline:2px solid #4884bb}
+.control{font-weight:550}
+.check{gap:9px;cursor:pointer;position:relative;margin-left:7px;font-size:14px}
+.check input{appearance:none;cursor:pointer;position:relative;height:21px;width:36px;border-radius:15px;background:#91a3ac;margin:0}
+.check input:checked{background:var(--teal)}
+.check input:before{content:"";position:absolute;top:3px;left:3px;width:15px;height:15px;border-radius:50%;background:white;box-shadow:0 1px 2px #344a5f45}
+.check input:checked:before{left:18px}
+#reset{margin-left:auto;display:flex;gap:6px;align-items:center;color:var(--teal);font-weight:550}
+#reset svg{width:16px}
+#reset:disabled{color:#748891;cursor:default}
+.stats,.charts{display:grid;gap:16px}
+.stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card,.panel{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 2px 3px rgba(16,46,56,.025);min-width:0}
+.card{padding:17px 20px 18px}
+.card-name{font-size:14px;color:#425c69;font-weight:560;gap:4px}
+.card-name svg{color:#728994;width:20px}
+.card .value{font-size:35px;letter-spacing:-1.1px;line-height:1.2;font-weight:680;margin:8px 0 6px}
+.card .value span{font-size:17px;font-weight:520;letter-spacing:-.3px;color:var(--muted)}
+.card.featured{background:#e3f4f0;border:1px solid #b4dfd6}
+.featured .value,.featured .card-name,.featured .card-name svg{color:#00665b}
+.hint{font-size:13px;color:var(--muted);line-height:18px}
+.charts{margin:16px 0;grid-template-columns:1fr 1fr}
+.panel{padding:21px 22px}
+.panel-head{gap:12px}
+.panel p.small{margin-top:4px;font-size:13px}
+.legend{gap:16px;flex-wrap:wrap;margin:14px 0 0;font-size:12px;color:#465965}
+.key{gap:6px}
+.key:before{content:"";width:10px;height:10px;border-radius:3px;background:var(--key)}
+.stacks,.ages{display:grid;gap:12px;align-content:center;min-height:144px}
+.stackrow{display:grid;align-items:center;grid-template-columns:68px 1fr 25px;gap:12px;text-align:left;width:100%}
+.stackrow .date{font-size:13px;color:var(--muted)}
+.stackrow.on .date{color:var(--teal);font-weight:700}
+.stackrow:hover .date,.barrow:hover .place{text-decoration:underline}
+.stackrow .total{font-size:14px;text-align:right;font-weight:620}
+.track{background:#edf2f4;border-radius:6px;overflow:hidden;display:flex;height:37px}
+.seg{display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:650;color:white}
+.fully{background:var(--teal)}
+.partly{background:var(--blue)}
+.supplied{background:var(--gold);color:#553008}
+.legend b{font-weight:650}
+.ages{gap:11px;position:relative;min-height:161px}
+.barrow{display:grid;grid-template-columns:108px 1fr 42px;gap:15px;width:100%;text-align:left;font-size:13px}
+.barrow .place{font-weight:550;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.barrow b{font-size:13px;text-align:right;font-weight:620}
+.age-track{border-radius:4px;height:14px;background:#edf2f4;position:relative}
+.age-track i{display:block;height:100%;border-radius:4px;background:#4c9c91}
+.age-track i.old{background:#df8b3a}
+.age-track em{position:absolute;width:0;top:-6px;bottom:-6px;border-left:1px dashed #596f76}
+.rule{display:flex;align-items:center;gap:7px;font-size:12px;color:var(--muted)}
+.rule:before{content:"";display:inline-block;height:13px;border-left:1px dashed #596f76}
+.table-panel{padding:0;overflow:hidden}
+.table-panel .panel-head{padding:17px 22px}
+.table-panel h2{display:flex;align-items:center;gap:9px}
+#number{padding:2px 8px;border-radius:7px;background:#ebf1f3;color:#3c5863;letter-spacing:0;font-size:13px;font-weight:600}
+.download{height:33px;font-size:13px;font-weight:550}
+.download svg{width:16px}
+.download:disabled{opacity:.45;cursor:default}
+.download:hover:not(:disabled),.control:hover{border-color:var(--teal)}
+.gridwrap{overflow:auto}
+table{width:100%;border-collapse:collapse;text-align:left;min-width:950px;table-layout:fixed}
+th,td{padding:12px 10px;border-top:1px solid #e4eaed}
+th{background:#f6f9fa;font-weight:550;font-size:12px;color:#516674;white-space:nowrap;padding-top:10px;padding-bottom:10px}
+td{font-size:13px;vertical-align:middle}
+th:first-child,td:first-child{padding-left:22px;width:24%}
+th:first-child+th{width:23%}th:nth-child(3){width:12%}th:nth-child(4){width:15%}th:nth-child(5){width:12%}
+th:last-child,td:last-child{padding-right:22px;text-align:right}
+td .open{display:block;color:#155e70;font-weight:600;text-align:left;line-height:1.35}
+td .open:hover{text-decoration:underline}
+td .truncate{white-space:normal;overflow-wrap:anywhere;width:100%;display:block}
+td small{color:var(--muted);font:11px/1.35 ui-monospace,Menlo,monospace;display:block;margin-top:3px}
+tr:hover td{background:#f8fbfa}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:550;line-height:1.3;white-space:nowrap}
+.tag:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
+.badge{display:inline-block;border-radius:6px;padding:4px 9px;background:#edf2f4;color:#49616d;font-size:12px;font-weight:550}
+.badge.warn{background:#fff0da;color:#914910}
+.blank{padding:34px 0;text-align:center!important;color:var(--muted);width:auto!important}
+footer{padding:14px 2px 21px;font-size:12px;display:flex;gap:24px;justify-content:space-between}
+dialog{width:min(520px,90vw);max-height:88vh;border:0;padding:24px;border-radius:15px;color:inherit;box-shadow:0 12px 65px #16293830}
+dialog::backdrop{background:#142a34a1}
+dialog h2{padding-right:12px}
+dialog a{color:var(--teal)}
+dialog p{line-height:1.55;margin-top:14px}
+dialog hr{border:0;border-bottom:1px solid var(--line);margin:18px 0}
+dialog small{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+#close{font-size:25px;line-height:1;padding:2px 6px}
+@media(max-width:1000px){.stats{grid-template-columns:1fr 1fr}.charts{grid-template-columns:1fr}.ctitle{align-items:flex-start;gap:12px;flex-direction:column}.barrow{grid-template-columns:110px 1fr 40px}}
+@media(max-width:630px){.wrap{width:92%}header .wrap{height:53px}.brand{font-size:16px;gap:6px}.brand span{display:none}.nav button{font-size:12px}main{padding-top:20px}h1{letter-spacing:-.5px}.sub{font-size:13px}.tools{margin:15px 0;gap:10px}.control{padding:0 8px;gap:5px;font-size:12px}.control svg{width:16px}.check{font-size:13px;margin:3px 0}.stats,.charts{gap:10px}.card{padding:13px}.card-name{font-size:12px;min-height:33px;align-items:start}.card-name svg{display:none}.card .value{font-size:29px;margin-top:2px}.card .value span{font-size:14px}.hint{font-size:12px}.panel:not(.table-panel){padding:16px}.charts{margin:10px 0}h2{font-size:16px}.barrow{grid-template-columns:81px 1fr 31px;gap:8px}.legend{gap:8px}.key{font-size:11px}.stackrow{grid-template-columns:52px 1fr 20px;gap:8px}.table-panel .panel-head{padding:13px}.table-panel h2{font-size:15px}footer{flex-direction:column;gap:8px}.rule{white-space:nowrap}}
+@media(max-width:760px){
+table,tbody,tr,td{display:block;min-width:0;width:100%!important}
+thead{display:none}
+tr{padding:15px 16px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:7px 8px}
+td,td:first-child,td:last-child{padding:0;border:0;min-width:0;white-space:normal}
+td:nth-child(1),td:nth-child(2),td.blank{grid-column:1/-1}
+td:nth-child(2){color:var(--muted);font-size:12px}
+td:nth-child(4),td:nth-child(6){text-align:right}
+td:nth-child(5):before{content:"Дней с обновления · ";font-size:12px;color:var(--muted)}
+.stackrow{grid-template-columns:62px 1fr 20px}
+.open{font-size:14px}
+}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0">
+<defs>
+<symbol id="logo" viewBox="0 0 32 32"><path d="M5 10h22M5 22h22M9 10l7 12 7-12"/><path fill="currentColor" stroke="none" d="M2 6h9v8H2zm19 0h9v8h-9zM12 18h8v8h-8z"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.5"/></symbol>
+<symbol id="date" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4.3" ry="9"/><path d="M3 12h18"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 1 7M3 4v6h6"/></symbol>
+<symbol id="chain" viewBox="0 0 24 24"><path d="m10 14 4-4m-3-3 2-2a4.3 4.3 0 0 1 6 6l-3 3m-3 3-2 2a4.3 4.3 0 0 1-6-6l3-3"/></symbol>
+<symbol id="task" viewBox="0 0 24 24"><path d="M8 5H5v16h14V5h-3M8 12l3 3 5-6"/><rect x="8" y="2" width="8" height="5" rx="1.5"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 5"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 3"/></symbol>
+<symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+</defs></svg>
+<header><div class="wrap"><div class="brand"><svg><use href="#logo"/></svg>GLEIF<span>Связи юридических лиц · Level 2</span></div><div class="nav"><button id="help"><svg><use href="#info"/></svg>Как читать показатели</button></div></div></header>
+<main class="wrap">
+<div class="ctitle"><div><h1>Иностранные материнские компании</h1>
+<p class="sub">Прямая консолидация отчётности российских юрлиц в выборке ДЗ 2</p></div><div id="status"></div></div>
+<div class="tools">
+<label class="control"><svg><use href="#date"/></svg><span id="date-label"></span><svg><use href="#down"/></svg><select id="snapshot" aria-label="Дата наблюдения"></select></label>
+<label class="control"><svg><use href="#globe"/></svg><span id="country-label"></span><svg><use href="#down"/></svg><select id="country" aria-label="Страна материнской компании"></select></label>
+<label class="check"><input type="checkbox" id="review">Только на проверку</label>
+<button id="reset"><svg><use href="#arrow"/></svg>Сбросить</button>
+</div>
+<div class="stats" aria-live="polite">
+<section class="card"><div class="card-name">Активные связи<svg><use href="#chain"/></svg></div><div class="value" id="links"></div><div class="hint" id="links-hint"></div></section>
+<section class="card featured"><div class="card-name">На проверку<svg><use href="#task"/></svg></div><div class="value" id="queue"></div><div class="hint" id="queue-hint"></div></section>
+<section class="card"><div class="card-name">Полностью подтверждены<svg><use href="#check"/></svg></div><div class="value" id="rate"></div><div class="hint" id="rate-hint"></div></section>
+<section class="card"><div class="card-name">Средний возраст записи<svg><use href="#clock"/></svg></div><div class="value" id="mean"></div><div class="hint" id="mean-hint"></div></section>
+</div>
+<div class="charts">
+<section class="panel"><h2>Подтверждение связей</h2><p class="small">Число связей по уровням в каждом срезе</p><div id="levels" class="stacks"></div>
+<div class="legend"><span class="key" style="--key:var(--teal)">Полное</span><span class="key" style="--key:var(--blue)">Частичное</span><span class="key" style="--key:var(--gold)">Со слов компании</span></div></section>
+<section class="panel"><h2>Дней с обновления</h2><p class="small">Среднее по стране материнской компании на выбранную дату</p><div class="ages" id="ages"></div><div class="rule">Порог проверки — свыше 180 дней</div></section>
+</div>
+<section class="panel table-panel">
+<div class="panel-head"><h2>Связи в выборке <span id="number"></span></h2><button class="download" id="csv"><svg><use href="#save"/></svg>Скачать CSV</button></div>
+<div class="gridwrap"><table><thead><tr><th>Российское юрлицо</th><th>Материнская компания</th><th>Страна</th><th>Подтверждение</th><th>Возраст, дни ↓</th><th>Проверка</th></tr></thead><tbody id="rows"></tbody></table></div>
+</section>
+<footer><span id="stamp"></span><span>Запись требует проверки при возрасте свыше 180 дней или подтверждении только со слов компании.</span></footer>
+</main>
+<dialog id="detail"><div class="panel-head"><h2 id="popup-title"></h2><button id="close" aria-label="Закрыть">×</button></div><div id="popup-content"></div></dialog>
+<script>
+const source = {"dates":[{"batch_id":"snapshot_a","snapshot_at":"2026-11-29T08:00:00Z"},{"batch_id":"snapshot_b","snapshot_at":"2026-11-30T08:00:00Z"}],"quality":[{"snapshot_at":"2026-11-29T08:00:00Z","country":"AE","needs_review":1,"links":1,"fully":0,"partly":0,"supplied":1,"stale":1,"age_sum":236},{"snapshot_at":"2026-11-29T08:00:00Z","country":"FR","needs_review":1,"links":1,"fully":0,"partly":1,"supplied":0,"stale":1,"age_sum":276},{"snapshot_at":"2026-11-29T08:00:00Z","country":"IN","needs_review":1,"links":1,"fully":0,"partly":1,"supplied":0,"stale":1,"age_sum":226},{"snapshot_at":"2026-11-29T08:00:00Z","country":"KZ","needs_review":1,"links":1,"fully":0,"partly":0,"supplied":1,"stale":0,"age_sum":73},{"snapshot_at":"2026-11-30T08:00:00Z","country":"AE","needs_review":1,"links":1,"fully":0,"partly":0,"supplied":1,"stale":1,"age_sum":237},{"snapshot_at":"2026-11-30T08:00:00Z","country":"FR","needs_review":0,"links":1,"fully":0,"partly":1,"supplied":0,"stale":0,"age_sum":0},{"snapshot_at":"2026-11-30T08:00:00Z","country":"KZ","needs_review":1,"links":1,"fully":0,"partly":0,"supplied":1,"stale":0,"age_sum":74},{"snapshot_at":"2026-11-30T08:00:00Z","country":"TR","needs_review":0,"links":1,"fully":1,"partly":0,"supplied":0,"stale":0,"age_sum":130}],"links":[{"snapshot_at":"2026-11-29T08:00:00Z","russian_lei":"253400B2D4HEEB176H41","russian_name":"\"Креди Агриколь Корпоративный и Инвестиционный Банк\" акционерное общество","foreign_lei":"1VUV7VQFKUOQSJ21A208","foreign_name":"CREDIT AGRICOLE CORPORATE AND INVESTMENT BANK","country":"FR","foreign_jurisdiction":"FR","last_update":"2026-02-26T07:37:05Z","age_days":276,"corroboration_level":"PARTIALLY_CORROBORATED","needs_review":1,"change_type":"base","evidence_url":"https://api.gleif.org/api/v1/lei-records/253400B2D4HEEB176H41/direct-parent-relationship"},{"snapshot_at":"2026-11-29T08:00:00Z","russian_lei":"253400THGNF0UK0D2657","russian_name":"Акционерное общество \"Инвестиционная компания Д8\"","foreign_lei":"254900D96VBN9KRFGF36","foreign_name":"DANUBE MANAGEMENT CONSULTING DMCC","country":"AE","foreign_jurisdiction":"AE","last_update":"2026-04-07T13:34:51Z","age_days":236,"corroboration_level":"ENTITY_SUPPLIED_ONLY","needs_review":1,"change_type":"base","evidence_url":"https://api.gleif.org/api/v1/lei-records/253400THGNF0UK0D2657/direct-parent-relationship"},{"snapshot_at":"2026-11-29T08:00:00Z","russian_lei":"253400Q24T70CT4GBC85","russian_name":"Общество с ограниченной ответственностью \"Гленмарк Импэкс\"","foreign_lei":"335800WKECZXIIT9GK20","foreign_name":"GLENMARK PHARMACEUTICALS LIMITED","country":"IN","foreign_jurisdiction":"IN","last_update":"2026-04-17T06:07:59Z","age_days":226,"corroboration_level":"PARTIALLY_CORROBORATED","needs_review":1,"change_type":"base","evidence_url":"https://api.gleif.org/api/v1/lei-records/253400Q24T70CT4GBC85/direct-parent-relationship"},{"snapshot_at":"2026-11-29T08:00:00Z","russian_lei":"2534003VAB3UWEFD0J90","russian_name":"Общество с ограниченной ответственностью \"АВИ Кэпитал\"","foreign_lei":"254900ITV35LLKRLTJ03","foreign_name":"Fonte Hedge Fund OEIC Limited","country":"KZ","foreign_jurisdiction":"KZ","last_update":"2026-09-17T08:30:56Z","age_days":73,"corroboration_level":"ENTITY_SUPPLIED_ONLY","needs_review":1,"change_type":"base","evidence_url":"https://api.gleif.org/api/v1/lei-records/2534003VAB3UWEFD0J90/direct-parent-relationship"},{"snapshot_at":"2026-11-30T08:00:00Z","russian_lei":"253400THGNF0UK0D2657","russian_name":"Акционерное общество \"Инвестиционная компания Д8\"","foreign_lei":"254900D96VBN9KRFGF36","foreign_name":"DANUBE MANAGEMENT CONSULTING DMCC","country":"AE","foreign_jurisdiction":"AE","last_update":"2026-04-07T13:34:51Z","age_days":237,"corroboration_level":"ENTITY_SUPPLIED_ONLY","needs_review":1,"change_type":"same","evidence_url":"https://api.gleif.org/api/v1/lei-records/253400THGNF0UK0D2657/direct-parent-relationship"},{"snapshot_at":"2026-11-30T08:00:00Z","russian_lei":"253400E66QH7F01AGQ96","russian_name":"Акционерное общество \"Денизбанк Москва\"","foreign_lei":"3RV7W250LTUQH12INJ88","foreign_name":"DENİZBANK ANONİM ŞİRKETİ","country":"TR","foreign_jurisdiction":"TR","last_update":"2026-07-23T11:19:20Z","age_days":130,"corroboration_level":"FULLY_CORROBORATED","needs_review":0,"change_type":"new","evidence_url":"https://api.gleif.org/api/v1/lei-records/253400E66QH7F01AGQ96/direct-parent-relationship"},{"snapshot_at":"2026-11-30T08:00:00Z","russian_lei":"2534003VAB3UWEFD0J90","russian_name":"Общество с ограниченной ответственностью \"АВИ Кэпитал\"","foreign_lei":"254900ITV35LLKRLTJ03","foreign_name":"Fonte Hedge Fund OEIC Limited","country":"KZ","foreign_jurisdiction":"KZ","last_update":"2026-09-17T08:30:56Z","age_days":74,"corroboration_level":"ENTITY_SUPPLIED_ONLY","needs_review":1,"change_type":"same","evidence_url":"https://api.gleif.org/api/v1/lei-records/2534003VAB3UWEFD0J90/direct-parent-relationship"},{"snapshot_at":"2026-11-30T08:00:00Z","russian_lei":"253400B2D4HEEB176H41","russian_name":"\"Креди Агриколь Корпоративный и Инвестиционный Банк\" акционерное общество","foreign_lei":"1VUV7VQFKUOQSJ21A208","foreign_name":"CREDIT AGRICOLE CORPORATE AND INVESTMENT BANK [DEMO]","country":"FR","foreign_jurisdiction":"FR","last_update":"2026-11-30T06:00:00Z","age_days":0,"corroboration_level":"PARTIALLY_CORROBORATED","needs_review":0,"change_type":"changed","evidence_url":"https://api.gleif.org/api/v1/lei-records/253400B2D4HEEB176H41/direct-parent-relationship"}]};
+const $ = id => document.getElementById(id);
+const esc = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const num = value => value === null ? '—' : new Intl.NumberFormat('ru-RU',{maximumFractionDigits:1}).format(value);
+const countryNames = {AE:'ОАЭ',FR:'Франция',KZ:'Казахстан',IN:'Индия',TR:'Турция'};
+const cn = code => countryNames[code] || code;
+const fmt = (iso,short=false) => new Date(iso).toLocaleDateString('ru-RU',
+    {timeZone:'UTC',day:'numeric',month:short?'short':'long',year:short?undefined:'numeric'}).replace(' г.','');
+const labels = {
+    FULLY_CORROBORATED:['Полное','var(--teal)'],
+    PARTIALLY_CORROBORATED:['Частичное','var(--blue)'],
+    ENTITY_SUPPLIED_ONLY:['Со слов компании','#d6862d']
+};
+const changes = {base:'Первое наблюдение',same:'Без изменений',changed:'Новая версия записи',new:'Впервые в этом срезе относительно предыдущего'};
+const last = source.dates[source.dates.length-1].snapshot_at;
+const snapshot = $('snapshot'), country = $('country'), review = $('review');
+for (const row of source.dates) snapshot.add(new Option(fmt(row.snapshot_at), row.snapshot_at));
+snapshot.value = last;
+country.add(new Option('Все страны','*'));
+const countries = [...new Set(source.quality.map(q=>q.country))].sort((a,b)=>cn(a).localeCompare(cn(b),'ru'));
+for (const c of countries) country.add(new Option(cn(c),c));
+let visible = [];
+function accepts(row) {
+    return (country.value === '*' || row.country === country.value) && (!review.checked || !!row.needs_review);
+}
+function totals(rows) {
+    const sum = key => rows.reduce((n,r)=>n+r[key],0);
+    const links = sum('links'), fully = sum('fully'), age = sum('age_sum');
+    return {links,fully,partly:sum('partly'),supplied:sum('supplied'),
+        review_count:rows.reduce((n,r)=>n+r.links*r.needs_review,0),stale:sum('stale'),
+        full_pct:links ? Math.round(1000*fully/links)/10 : null,
+        avg_age:links ? Math.round(10*age/links)/10 : null};
+}
+function metric(id,value,suffix,hint) {
+    $(id).dataset.value = value === null ? '' : value;
+    $(id).innerHTML = num(value)+(value!==null && suffix ? ' <span>'+suffix+'</span>' : '');
+    $(id+'-hint').textContent = hint;
+}
+function drawComparison(groups) {
+    const series = source.dates.map(({snapshot_at:at})=>({at,...totals(groups.filter(r=>r.snapshot_at===at))}));
+    const max = Math.max(1,...series.map(s=>s.links));
+    $('levels').innerHTML = series.map(row=>{
+        const seg = ['fully','partly','supplied'].map((key,i)=>{
+            const count = row[key];
+            const name = ['Полное','Частичное','Со слов компании'][i];
+            if (!count) return '';
+            return '<span class="seg '+key+'" style="width:'+count*100/max+'%" title="'+name+' · '+count+'">'+count+'</span>';
+        }).join('');
+        return '<button class="stackrow '+(row.at===snapshot.value?'on':'')+'" data-at="'+esc(row.at)+'" '+
+            'aria-label="'+fmt(row.at)+', полное '+row.fully+', частичное '+row.partly+', со слов компании '+row.supplied+'">'+
+            '<span class="date">'+fmt(row.at,true)+'</span><span class="track">'+seg+'</span><span class="total">'+row.links+'</span></button>';
+    }).join('');
+    for (const b of document.querySelectorAll('.stackrow')) b.onclick = ()=>{snapshot.value=b.dataset.at; draw()};
+}
+function drawAges(current) {
+    const series = [...new Set(current.map(r=>r.country))].map(code=>({
+        code,days:totals(current.filter(r=>r.country===code)).avg_age
+    })).sort((a,b)=>b.days-a.days);
+    // Единая шкала по всем срезам, чтобы фильтр не менял смысл длины полосы.
+    const limit = Math.max(210, 30*Math.ceil(source.links.reduce((x,r)=>Math.max(x,r.age_days),0)/30));
+    $('ages').innerHTML = series.map(s=>
+        '<button class="barrow" data-code="'+esc(s.code)+'" title="Выбрать страну">'+
+        '<span class="place">'+esc(cn(s.code))+'</span><span class="age-track">'+
+        '<i class="'+(s.days>180?'old':'')+'" style="width:'+100*s.days/limit+'%"></i>'+
+        '<em style="left:'+18000/limit+'%"></em></span><b>'+num(s.days)+'</b></button>'
+    ).join('') || '<div class="blank">Нет связей по выбранным условиям</div>';
+    for(const b of document.querySelectorAll('.barrow')) b.onclick=()=>{
+        country.value=country.value===b.dataset.code?'*':b.dataset.code; draw()
+    };
+}
+function popup(title,body) {
+    $('popup-title').textContent = title;
+    $('popup-content').innerHTML = body;
+    $('detail').showModal();
+}
+function detail(row) {
+    const reasons = [];
+    if (row.age_days>180) reasons.push('с последнего обновления прошло больше 180 дней');
+    if (row.corroboration_level==='ENTITY_SUPPLIED_ONLY') reasons.push('сведения предоставила сама компания');
+    const why = reasons.length ? 'Причина проверки — '+reasons.join(', ')+'.' : 'Правила проверки не сработали.';
+    popup('Карточка связи', '<p><b>'+esc(row.russian_name)+'</b><small>LEI · '+esc(row.russian_lei)+'</small></p>'+
+        '<p>Прямая материнская компания</p><b>'+esc(row.foreign_name)+'</b><small>'+esc(row.foreign_jurisdiction)+' · LEI '+esc(row.foreign_lei)+'</small>'+
+        '<hr><p>'+fmt(row.snapshot_at)+' · '+changes[row.change_type]+'.<br>Последнее обновление — '+fmt(row.last_update)+'.</p>'+
+        '<p>'+why+'</p><p><a href="'+esc(row.evidence_url)+'" target="_blank" rel="noopener">Запись GLEIF ↗</a></p>'+
+        '<small>Ссылка ведёт к текущей записи. Изменения в срезе 30 ноября смоделированы.</small>');
+}
+function drawRows() {
+    $('number').textContent = visible.length;
+    $('csv').disabled = !visible.length;
+    $('rows').innerHTML = visible.map((r,i)=>{
+        const [level,color] = labels[r.corroboration_level];
+        const short = r.russian_name.replace(/^(Общество с ограниченной ответственностью|Акционерное общество) /i,'')
+          .replace(/ акционерное общество$/i,'').replaceAll('"','');
+        return '<tr data-key="'+esc(r.russian_lei)+'"><td><button class="open truncate" data-i="'+i+'" title="'+esc(r.russian_name)+'">'+
+            esc(short)+'</button><small>'+esc(r.russian_lei)+'</small></td><td><span class="truncate" title="'+esc(r.foreign_name)+'">'+
+            esc(r.foreign_name)+'</span></td><td>'+esc(cn(r.country))+'</td><td><span class="tag" style="--c:'+color+'">'+level+
+            '</span></td><td>'+r.age_days+'</td><td><span class="badge '+(r.needs_review?'warn':'')+'">'+(r.needs_review?'Нужна':'Не нужна')+'</span></td></tr>';
+    }).join('') || '<tr><td class="blank" colspan="6">Связей нет. Измените страну или снимите фильтр проверки.</td></tr>';
+    for (const b of document.querySelectorAll('.open')) b.onclick=()=>detail(visible[Number(b.dataset.i)]);
+}
+function draw() {
+    const at = snapshot.value;
+    const selected = source.dates.find(d=>d.snapshot_at===at);
+    $('date-label').textContent=fmt(at);
+    $('country-label').textContent=country.selectedOptions[0].text;
+    $('status').textContent=selected.batch_id==='snapshot_a'?'Срез A · данные ДЗ 1':'Срез B · учебный сценарий';
+    $('status').className=selected.batch_id==='snapshot_a'?'real':'';
+    $('stamp').textContent = 'Наблюдение · '+fmt(at)+' · '+at.slice(11,16)+' UTC';
+    $('reset').disabled=country.value==='*' && !review.checked && at===last;
+    const groups = source.quality.filter(accepts);
+    const current = groups.filter(r=>r.snapshot_at===at);
+    visible = source.links.filter(r=>r.snapshot_at===at && accepts(r));
+    const m = totals(current);
+    const count = new Set(current.map(r=>r.country)).size;
+    metric('links',m.links,'','Стран материнских компаний — '+count);
+    metric('queue',m.review_count,'',m.links ? num(100*m.review_count/m.links)+'% выбранных связей' : 'Нет наблюдений');
+    metric('rate',m.full_pct,'%',m.links ? m.fully+' из '+m.links+' в срезе' : 'Нет наблюдений');
+    metric('mean',m.avg_age,'дн.','Старше 180 дней — '+m.stale);
+    drawComparison(groups);
+    drawAges(current);
+    drawRows();
+}
+$('csv').onclick=()=>{
+    if(!visible.length) return;
+    const keys=Object.keys(visible[0]);
+    const cell=x=>'"'+String(x).replace(/^[=+\-@\t\r]/,"'$&").replaceAll('"','""')+'"';
+    const text=[keys,...visible.map(row=>keys.map(k=>row[k]))].map(row=>row.map(cell).join(';')).join('\r\n');
+    const url=URL.createObjectURL(new Blob(['\uFEFF'+text],{type:'text/csv;charset=utf-8;'}));
+    const anchor=document.createElement('a');
+    anchor.download='gleif-'+snapshot.value.slice(0,10)+'.csv';
+    anchor.href=url;
+    anchor.click();
+    setTimeout(()=>URL.revokeObjectURL(url),5000);
+};
+$('help').onclick=()=>popup('Как читать показатели',
+    '<p><b>Связь</b> означает, что зарубежная материнская компания напрямую консолидирует отчётность российского юрлица. Одно российское юрлицо учитывается один раз за срез. Доля владения здесь не измеряется.</p>'+
+    '<p><b>На проверку</b> попадают записи старше 180 дней или со сведениями только от организации. Совпадение обоих условий учитывается один раз. Это рабочее правило аналитика.</p>'+
+    '<p><b>Полное подтверждение</b> — доля связей уровня FULLY_CORROBORATED среди всех связей после фильтра. Возраст — разница календарных дат UTC. Пустой выборке соответствует прочерк у долей и среднего.</p>'+
+    '<p>Нажмите на дату на диаграмме, страну или российское юрлицо в таблице. Первая диаграмма сохраняет обе даты для сравнения. Вторая поставка моделирует изменения в учебной выборке.</p>');
+$('close').onclick=()=>$('detail').close();
+$('reset').onclick=()=>{snapshot.value=last; country.value='*'; review.checked=false; draw()};
+for(const control of [snapshot,country,review]) control.onchange=draw;
+draw();
+</script>
+</body>
+</html>

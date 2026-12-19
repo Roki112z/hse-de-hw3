@@ -1,0 +1,59 @@
+{
+  "batch_id": "snapshot_a",
+  "snapshot_at": "2026-11-29T08:00:00Z",
+  "provenance": "Four rows from the HW1 GLEIF extract, Golden Copy 2026-11-29 08:00 UTC. This file is the full input for the four-record exercise.",
+  "rows": [
+    {
+      "foreign_lei": "1VUV7VQFKUOQSJ21A208",
+      "foreign_name": "CREDIT AGRICOLE CORPORATE AND INVESTMENT BANK",
+      "foreign_jurisdiction": "FR",
+      "russian_lei": "253400B2D4HEEB176H41",
+      "russian_name": "\"Креди Агриколь Корпоративный и Инвестиционный Банк\" акционерное общество",
+      "relationship_type": "IS_DIRECTLY_CONSOLIDATED_BY",
+      "relationship_status": "ACTIVE",
+      "registration_status": "PUBLISHED",
+      "evidence_url": "https://api.gleif.org/api/v1/lei-records/253400B2D4HEEB176H41/direct-parent-relationship",
+      "last_update": "2026-02-26 07:37:05+00:00",
+      "corroboration_level": "PARTIALLY_CORROBORATED"
+    },
+    {
+      "foreign_lei": "254900D96VBN9KRFGF36",
+      "foreign_name": "DANUBE MANAGEMENT CONSULTING DMCC",
+      "foreign_jurisdiction": "AE",
+      "russian_lei": "253400THGNF0UK0D2657",
+      "russian_name": "Акционерное общество \"Инвестиционная компания Д8\"",
+      "relationship_type": "IS_DIRECTLY_CONSOLIDATED_BY",
+      "relationship_status": "ACTIVE",
+      "registration_status": "PUBLISHED",
+      "evidence_url": "https://api.gleif.org/api/v1/lei-records/253400THGNF0UK0D2657/direct-parent-relationship",
+      "last_update": "2026-04-07 13:34:51+00:00",
+      "corroboration_level": "ENTITY_SUPPLIED_ONLY"
+    },
+    {
+      "foreign_lei": "254900ITV35LLKRLTJ03",
+      "foreign_name": "Fonte Hedge Fund OEIC Limited",
+      "foreign_jurisdiction": "KZ",
+      "russian_lei": "2534003VAB3UWEFD0J90",
+      "russian_name": "Общество с ограниченной ответственностью \"АВИ Кэпитал\"",
+      "relationship_type": "IS_DIRECTLY_CONSOLIDATED_BY",
+      "relationship_status": "ACTIVE",
+      "registration_status": "PUBLISHED",
+      "evidence_url": "https://api.gleif.org/api/v1/lei-records/2534003VAB3UWEFD0J90/direct-parent-relationship",
+      "last_update": "2026-09-17 08:30:56+00:00",
+      "corroboration_level": "ENTITY_SUPPLIED_ONLY"
+    },
+    {
+      "foreign_lei": "335800WKECZXIIT9GK20",
+      "foreign_name": "GLENMARK PHARMACEUTICALS LIMITED",
+      "foreign_jurisdiction": "IN",
+      "russian_lei": "253400Q24T70CT4GBC85",
+      "russian_name": "Общество с ограниченной ответственностью \"Гленмарк Импэкс\"",
+      "relationship_type": "IS_DIRECTLY_CONSOLIDATED_BY",
+      "relationship_status": "ACTIVE",
+      "registration_status": "PUBLISHED",
+      "evidence_url": "https://api.gleif.org/api/v1/lei-records/253400Q24T70CT4GBC85/direct-parent-relationship",
+      "last_update": "2026-04-17 06:07:59+00:00",
+      "corroboration_level": "PARTIALLY_CORROBORATED"
+    }
+  ]
+}

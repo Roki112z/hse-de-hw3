@@ -1,0 +1,14 @@
+test_180_day_boundary (test_mart.MartTests) ... ok
+test_filters_and_jurisdiction_prefix (test_mart.MartTests) ... ok
+test_move_into_existing_group_and_drop (test_mart.MartTests) ... ok
+test_numerators_and_empty_set (test_mart.MartTests) ... ok
+test_prepared_csv_matches_hw2 (test_mart.MartTests) ... ok
+test_reconciliation_detects_corruption (test_mart.MartTests) ... ok
+test_rollback_on_bad_data (test_mart.MartTests) ... ok
+test_scd2_right_limit_and_sample_changes (test_mart.MartTests) ... ok
+test_two_snapshots_and_unchanged_repeat (test_mart.MartTests) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.085s
+
+OK

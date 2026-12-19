@@ -1,0 +1,42 @@
+dm_links PK ['snapshot_at', 'russian_lei']
+dm_quality PK ['snapshot_at', 'country', 'needs_review']
+SELECT * FROM dm_quality ORDER BY snapshot_at,country,needs_review;
+snapshot_at | country | needs_review | links | fully | partly | supplied | stale | age_sum
+2026-11-29T08:00:00Z | AE | 1 | 1 | 0 | 0 | 1 | 1 | 236
+2026-11-29T08:00:00Z | FR | 1 | 1 | 0 | 1 | 0 | 1 | 276
+2026-11-29T08:00:00Z | IN | 1 | 1 | 0 | 1 | 0 | 1 | 226
+2026-11-29T08:00:00Z | KZ | 1 | 1 | 0 | 0 | 1 | 0 | 73
+2026-11-30T08:00:00Z | AE | 1 | 1 | 0 | 0 | 1 | 1 | 237
+2026-11-30T08:00:00Z | FR | 0 | 1 | 0 | 1 | 0 | 0 | 0
+2026-11-30T08:00:00Z | KZ | 1 | 1 | 0 | 0 | 1 | 0 | 74
+2026-11-30T08:00:00Z | TR | 0 | 1 | 1 | 0 | 0 | 0 | 130
+
+SELECT snapshot_at, russian_lei, country, age_days, needs_review, change_type
+FROM dm_links ORDER BY snapshot_at,country,russian_lei;
+snapshot_at | russian_lei | country | age_days | needs_review | change_type
+2026-11-29T08:00:00Z | 253400THGNF0UK0D2657 | AE | 236 | 1 | base
+2026-11-29T08:00:00Z | 253400B2D4HEEB176H41 | FR | 276 | 1 | base
+2026-11-29T08:00:00Z | 253400Q24T70CT4GBC85 | IN | 226 | 1 | base
+2026-11-29T08:00:00Z | 2534003VAB3UWEFD0J90 | KZ | 73 | 1 | base
+2026-11-30T08:00:00Z | 253400THGNF0UK0D2657 | AE | 237 | 1 | same
+2026-11-30T08:00:00Z | 253400B2D4HEEB176H41 | FR | 0 | 0 | changed
+2026-11-30T08:00:00Z | 2534003VAB3UWEFD0J90 | KZ | 74 | 1 | same
+2026-11-30T08:00:00Z | 253400E66QH7F01AGQ96 | TR | 130 | 0 | new
+
+SELECT snapshot_at, SUM(links) AS links, SUM(links*needs_review) AS review_count,
+       SUM(stale) AS stale, SUM(fully) AS fully,
+       ROUND(100.0*SUM(fully)/SUM(links),1) AS full_pct,
+       ROUND(1.0*SUM(age_sum)/SUM(links),1) AS avg_age
+FROM dm_quality GROUP BY snapshot_at ORDER BY snapshot_at;
+snapshot_at | links | review_count | stale | fully | full_pct | avg_age
+2026-11-29T08:00:00Z | 4 | 4 | 3 | 0 | 0.0 | 202.8
+2026-11-30T08:00:00Z | 4 | 2 | 1 | 1 | 25.0 | 110.3
+
+-- Карточка детализации одной страны. Сортировка однозначна при равном возрасте.
+SELECT russian_lei, russian_name, foreign_name, age_days, needs_review
+FROM dm_links
+WHERE country=:country AND snapshot_at=:at
+ORDER BY age_days DESC, russian_lei
+LIMIT 20;
+ country = FR, at = 2026-11-30T08:00:00Z
+{'russian_lei': '253400B2D4HEEB176H41', 'russian_name': '"Креди Агриколь Корпоративный и Инвестиционный Банк" акционерное общество', 'foreign_name': 'CREDIT AGRICOLE CORPORATE AND INVESTMENT BANK [DEMO]', 'age_days': 0, 'needs_review': 0}

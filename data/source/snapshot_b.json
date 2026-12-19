@@ -1,0 +1,59 @@
+{
+  "batch_id": "snapshot_b",
+  "snapshot_at": "2026-11-30T08:00:00Z",
+  "provenance": "Simulated full training snapshot, not a second registry observation. One name gets a [DEMO] suffix and an illustrative update time, one record leaves the sample and another enters it.",
+  "rows": [
+    {
+      "foreign_lei": "1VUV7VQFKUOQSJ21A208",
+      "foreign_name": "CREDIT AGRICOLE CORPORATE AND INVESTMENT BANK [DEMO]",
+      "foreign_jurisdiction": "FR",
+      "russian_lei": "253400B2D4HEEB176H41",
+      "russian_name": "\"Креди Агриколь Корпоративный и Инвестиционный Банк\" акционерное общество",
+      "relationship_type": "IS_DIRECTLY_CONSOLIDATED_BY",
+      "relationship_status": "ACTIVE",
+      "registration_status": "PUBLISHED",
+      "evidence_url": "https://api.gleif.org/api/v1/lei-records/253400B2D4HEEB176H41/direct-parent-relationship",
+      "last_update": "2026-11-30T06:00:00+00:00",
+      "corroboration_level": "PARTIALLY_CORROBORATED"
+    },
+    {
+      "foreign_lei": "254900D96VBN9KRFGF36",
+      "foreign_name": "DANUBE MANAGEMENT CONSULTING DMCC",
+      "foreign_jurisdiction": "AE",
+      "russian_lei": "253400THGNF0UK0D2657",
+      "russian_name": "Акционерное общество \"Инвестиционная компания Д8\"",
+      "relationship_type": "IS_DIRECTLY_CONSOLIDATED_BY",
+      "relationship_status": "ACTIVE",
+      "registration_status": "PUBLISHED",
+      "evidence_url": "https://api.gleif.org/api/v1/lei-records/253400THGNF0UK0D2657/direct-parent-relationship",
+      "last_update": "2026-04-07 13:34:51+00:00",
+      "corroboration_level": "ENTITY_SUPPLIED_ONLY"
+    },
+    {
+      "foreign_lei": "254900ITV35LLKRLTJ03",
+      "foreign_name": "Fonte Hedge Fund OEIC Limited",
+      "foreign_jurisdiction": "KZ",
+      "russian_lei": "2534003VAB3UWEFD0J90",
+      "russian_name": "Общество с ограниченной ответственностью \"АВИ Кэпитал\"",
+      "relationship_type": "IS_DIRECTLY_CONSOLIDATED_BY",
+      "relationship_status": "ACTIVE",
+      "registration_status": "PUBLISHED",
+      "evidence_url": "https://api.gleif.org/api/v1/lei-records/2534003VAB3UWEFD0J90/direct-parent-relationship",
+      "last_update": "2026-09-17 08:30:56+00:00",
+      "corroboration_level": "ENTITY_SUPPLIED_ONLY"
+    },
+    {
+      "foreign_lei": "3RV7W250LTUQH12INJ88",
+      "foreign_name": "DENİZBANK ANONİM ŞİRKETİ",
+      "foreign_jurisdiction": "TR",
+      "russian_lei": "253400E66QH7F01AGQ96",
+      "russian_name": "Акционерное общество \"Денизбанк Москва\"",
+      "relationship_type": "IS_DIRECTLY_CONSOLIDATED_BY",
+      "relationship_status": "ACTIVE",
+      "registration_status": "PUBLISHED",
+      "evidence_url": "https://api.gleif.org/api/v1/lei-records/253400E66QH7F01AGQ96/direct-parent-relationship",
+      "last_update": "2026-07-23 11:19:20+00:00",
+      "corroboration_level": "FULLY_CORROBORATED"
+    }
+  ]
+}
